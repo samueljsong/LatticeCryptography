@@ -5,8 +5,8 @@
 #define MATRIX_H
 
 #define MATRIX_SIZE 3
-
-#define Q 12
+#define N 3
+#define Q 3329
 
 typedef struct {
     size_t rows;
@@ -22,7 +22,7 @@ int32_t matrix_get (const Matrix *m, int row, int column);
 //Matrix Helper Functions
 void matrix_print          (const Matrix *m);
 void matrix_temporary_setup(Matrix *m);
-void matrix_transpose      (Matrix *a);
+Matrix matrix_transpose(const Matrix *m);
 
 //Matrix Operations
 Matrix matrix_addition      (const Matrix *a, const Matrix *b);
